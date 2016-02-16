@@ -1,4 +1,4 @@
-# 1.  Setup FLATPAGES with Tiny
+#Setup FLATPAGES with Tiny
 a. Install the sites framework by adding 'django.contrib.sites' to your INSTALLED_APPS setting, if it’s not already in there.
 * Also make sure you’ve correctly set SITE_ID to the ID of the site the settings file represents.
 * This will usually be 1 (i.e. SITE_ID = 1, but if you’re using the sites framework to manage multiple sites, it could be the ID of a different site.
