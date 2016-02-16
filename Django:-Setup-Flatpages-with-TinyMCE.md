@@ -16,8 +16,8 @@ g. add a flatpage (url /flatpages/test/ e.g.)
 h. in your template directory, just create a flatpages directory containing a file default.html (see flatpages documentation for content)
 i. create /admin/flatpages/flatpage directory in the template folder
 j. copy the file 'change_form.html' from './django/contrib/admin/templates/admin'
-k. edit the form, add (in the header):
-`    <script src='//cdn.tinymce.com/4/tinymce.min.js'></script>`   
+k. edit the form, add (in the header):    
+`<script src='//cdn.tinymce.com/4/tinymce.min.js'></script>`   
 `<script>`   
 `tinymce.init({`   
 `selector: '#id_content',`   
